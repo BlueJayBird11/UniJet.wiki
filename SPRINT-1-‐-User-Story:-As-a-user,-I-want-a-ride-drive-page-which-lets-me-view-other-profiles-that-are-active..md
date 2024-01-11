@@ -1,4 +1,3 @@
-Placeholder
 # About Filter Button
 
 ## Filter Modal
