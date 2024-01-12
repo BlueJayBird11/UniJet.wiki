@@ -9,7 +9,7 @@ User Role Based Display: Dynamically displays history entries based on the user'
 
 Date Filtering: Allows users to filter the historical data based on a specific date. You can filter the dates by typing in the required date or selecting it. We used React's built in calendar feature for it.
 
-```
+
 
 # Usage
 The 'History' component is used to display a list of ride history entries. It requires 'userRole' to determine the perspective of the history for (Driver or passenger)
@@ -37,3 +37,4 @@ This is the snippet of code used for filtering searches:
     const convertedSearchDate = convertDateFormat(searchDate);
     return entry.date.includes(convertedSearchDate);
   });
+'''
