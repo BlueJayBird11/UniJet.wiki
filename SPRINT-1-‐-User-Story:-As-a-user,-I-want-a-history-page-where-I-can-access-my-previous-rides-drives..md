@@ -39,3 +39,11 @@ This is the snippet of code used for filtering searches:
     return entry.date.includes(convertedSearchDate);
   });
 ```
+
+# userRole
+The contents on history page changes based on if the user is looking at it as a driver or a passenger.
+When in driver's mode they can view it as:
+![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/5bab9a09-17ef-414f-b089-5183c99e905f)
+
+and when in passenger's mode, they can view it as:
+![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/c5533aa3-1e57-4fa1-9f9a-25f324717e56)
