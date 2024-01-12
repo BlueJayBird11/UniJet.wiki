@@ -49,14 +49,32 @@ One thing to note is that framer-motion is used to give the elements slight anim
 >
 ```
 
-# About Filter Button
+# Filter, Search, Optimize
+![image](https://github.com/BlueJayBird11/UniJet/assets/51869746/5da2eebb-0d05-4b6c-a201-ed9c7e3d8199)
 
-## Filter Modal
+## About Filter Button
+The filter button toggles a boolean variable to switch which in turn makes a div visible for the filter modal
 
-# About Optimize Button
+`const [isMenuToggled, setIsMenuToggled] = useState<boolean>(false);`
 
-## Optimize Functionality
+### Filter Modal
+![image](https://github.com/BlueJayBird11/UniJet/assets/51869746/a916632c-6571-4ae6-9060-871e34df8c4e)
 
-# About Seach Bar
+```
+{/* FILTER MODAL */}
+{ isMenuToggled && (
+      <div 
+        className="fixed left-0 top-20 z-40 h-80 w-[300px] bg-primary-green-500 drop-shadow-xl rounded-md"
+      >
+          <p>Filter options will go here</p>
+      </div>
+  )}
+```
 
-## Search Bar functionality
+## About Optimize Button
+
+### Optimize Functionality
+
+## About Seach Bar
+
+### Search Bar functionality
