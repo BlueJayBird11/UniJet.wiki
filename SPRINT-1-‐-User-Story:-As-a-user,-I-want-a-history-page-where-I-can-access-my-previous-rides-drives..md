@@ -52,7 +52,7 @@ When in driver's mode they can view it as:
 and when in passenger's mode, they can view it as:
 ![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/c5533aa3-1e57-4fa1-9f9a-25f324717e56)
 
-# Sample data
+# Ride data
 Since we do not have backend for it and cannot access rides, we've used a sample data 'historyEntries'.
 ```
 const historyEntries = [
