@@ -57,9 +57,6 @@ The filter button toggles a boolean variable to switch which in turn makes a div
 
 `const [isMenuToggled, setIsMenuToggled] = useState<boolean>(false);`
 
-### Filter Modal
-![image](https://github.com/BlueJayBird11/UniJet/assets/51869746/a916632c-6571-4ae6-9060-871e34df8c4e)
-
 ```
 {/* FILTER MODAL */}
 { isMenuToggled && (
@@ -70,6 +67,11 @@ The filter button toggles a boolean variable to switch which in turn makes a div
       </div>
   )}
 ```
+
+### Filter Modal
+![image](https://github.com/BlueJayBird11/UniJet/assets/51869746/a916632c-6571-4ae6-9060-871e34df8c4e)
+
+Currently, there is no options in the filter modal
 
 ## About Optimize Button
 
