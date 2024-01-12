@@ -60,3 +60,15 @@ const handleStatusClick = () => {
     onlineStatus(!offlineStatus)
 ```
 
+Then simply toggle when a click is registered.
+```
+<div className='flex justify-center items-start'>
+                <button
+                        className={`text-3xl p-5 font-bold text-primary-black  rounded-full focus:outline-none mt-24 ${offlineStatus ? 'bg-primary-red' : 'bg-primary-green'}`}
+                        onClick={handleStatusClick}
+                    >
+                        {offlineStatus ? 'Offline' : 'Online'}
+                </button>
+            </div>
+``` 
+
