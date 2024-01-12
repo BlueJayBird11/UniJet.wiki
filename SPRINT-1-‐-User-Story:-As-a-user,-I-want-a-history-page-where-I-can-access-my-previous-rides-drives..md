@@ -37,4 +37,4 @@ This is the snippet of code used for filtering searches:
     const convertedSearchDate = convertDateFormat(searchDate);
     return entry.date.includes(convertedSearchDate);
   });
-'''
+```
