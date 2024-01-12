@@ -1,7 +1,7 @@
 # About History Page
 The history page can be accessed by clicking the clock button on the navigation bar.
 
-![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/19f67be8-fd15-4b6f-b410-273dd987d25b)
+![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/8274e9c9-744b-499f-8cd6-ed6afaa270bf)
 
 # Features
 User Role Based Display: Dynamically displays history entries based on the user's role (driver or passenger). For now, you can do it by changing this userRole in App.tsx
