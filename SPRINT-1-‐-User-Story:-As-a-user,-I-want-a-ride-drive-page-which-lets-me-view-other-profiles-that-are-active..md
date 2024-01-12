@@ -89,5 +89,18 @@ const shuffleDrivers = () => {
 ```
 
 ## About Seach Bar
+The search bar at the moment will filter the divs be name, removing the elements that don't match.
 
 ### Search Bar functionality
+This is the function that handles the search, ChatGPT was used for this:
+
+```
+const handleSearch = (e: React.ChangeEvent<HTMLInputElement>) => {
+  setSearchTerm(e.target.value);
+  // You can filter the drivers based on the search term here
+  const filteredBoxes = initalDrivers.filter(value =>
+    value.name.toLowerCase().includes(e.target.value.toLowerCase())
+  );
+  setDrivers(filteredBoxes);
+};
+```
