@@ -45,10 +45,18 @@ This page also includes a simple settings page and a toggle button for offline a
 ## Settings Icon
 
 ## Online/Offline Button
-Since their is currently no backend, the online/offline button does nothing more than what you see visually
+Since there is currently no backend, the online/offline button does nothing more than what you see visually
 
 ![chrome-capture-2024-1-11](https://github.com/BlueJayBird11/UniJet/assets/80532206/a5e857f0-763d-4911-a108-cc274ede0266)
 
-eventually this will change the status of the user making them available for rides
+Eventually, this will change the status of the user making them available for rides.
 
+We define a simple structure to control the button. 
+
+```
+const [offlineStatus, onlineStatus] = useState(false);
+
+const handleStatusClick = () => { 
+    onlineStatus(!offlineStatus)
+```
 
