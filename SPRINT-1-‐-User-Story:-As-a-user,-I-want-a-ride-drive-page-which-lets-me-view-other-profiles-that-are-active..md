@@ -69,13 +69,24 @@ The filter button toggles a boolean variable to switch which in turn makes a div
 ```
 
 ### Filter Modal
-![image](https://github.com/BlueJayBird11/UniJet/assets/51869746/a916632c-6571-4ae6-9060-871e34df8c4e)
+![image](https://github.com/BlueJayBird11/UniJet/assets/51869746/60869934-7921-4cd1-b684-b4831ff62562)
 
 Currently, there is no options in the filter modal
 
 ## About Optimize Button
+In the future, the optimize button will try to find passengers with similar schedules to the driver's, however that shall be saved for a future user story.
 
 ### Optimize Functionality
+Currently, all the button does is shuffle the people's order.
+
+Shuffle function called with the button click:
+
+```
+const shuffleDrivers = () => {
+ const shuffledBoxes = [...drivers].sort(() => Math.random() - 0.5);
+ setDrivers(shuffledBoxes);
+};
+```
 
 ## About Seach Bar
 
