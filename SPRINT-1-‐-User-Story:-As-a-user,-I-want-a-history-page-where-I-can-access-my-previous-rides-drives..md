@@ -20,6 +20,7 @@ The 'History' component is used to display a list of ride history entries. It re
 Users can filter the history entries by selecting a date from the date input field.
 
 ![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/4bfb7f8d-0d8c-4830-a6f1-b20911b0ef35)
+
 This is the snippet of code used for filtering searches:
 ```
   const [searchDate, setSearchDate] = useState('');
