@@ -51,3 +51,14 @@ When in driver's mode they can view it as:
 
 and when in passenger's mode, they can view it as:
 ![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/c5533aa3-1e57-4fa1-9f9a-25f324717e56)
+
+# Sample data
+Since we do not have backend for it and cannot access rides, we've used a sample data 'historyEntries'.
+```
+const historyEntries = [
+    // Sample data, replace with actual data fetching logic
+    { date: "01/10/2024", name: userRole === 'driver' ? "Taylor Swift" : "Chris Hemsworth", totalTime: 3, amount: 50.00 },
+    { date: "01/06/2024", name: userRole === 'driver' ? "Ryan Reynolds" : "Benedict Cumberbatch", totalTime: 1.75, amount: 30.00 },
+    { date: "01/04/2024", name: userRole === 'driver' ? "George Clooney" : "Julia Roberts", totalTime: 2.6, amount: 47.00 },
+];
+```
