@@ -16,6 +16,24 @@ Second, find where all the routes are in the return area and add it as a route w
 
 `<Route path="/<pagename>" element={<<PageName> />}/>`
 
+## Adding a Link to a page
+To add a Link to a page, use the Link element
+
+```
+<Link to="/<pagename>">
+    Link
+</Link>
+```
+
+If you wish to use a button, then you can simply have it as an inner element
+
+```
+<Link to="/<pagename>">
+     <button> 
+         Link
+     </button> 
+</Link>
+```
 
 # About Settings Icon
 
