@@ -1,6 +1,21 @@
 # About Navigation Bar
+One of the first things that was necessary when creating the web application was the navigation bar:
 
-## Links
+![image](https://github.com/BlueJayBird11/UniJet/assets/51869746/bf189450-1128-44e8-884f-455050956329)
+
+The navigation bar uses HeroIcons for its images and React's routing module: react-router-dom
+
+## Adding a page
+If someone wants to add a page to the project, then they must go to App.tsx and add it as a Route:
+
+First, import the Page
+
+`import <PageName> from "@/scenes/<pagename>";`
+
+Second, find where all the routes are in the return area and add it as a route with the proper syntax:
+
+`<Route path="/<pagename>" element={<<PageName> />}/>`
+
 
 # About Settings Icon
 
