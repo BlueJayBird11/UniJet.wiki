@@ -23,10 +23,12 @@ Users can filter the history entries by selecting a date from the date input fie
 ![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/4bfb7f8d-0d8c-4830-a6f1-b20911b0ef35)
 
 User's can also filter the ride by clicking the calendar button on the right side and it prompts up a calendar from where you can choose a date from.
+
 ![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/67e4b965-b625-422e-8b60-1607cbfda870)
 
 
 This is the snippet of code used for filtering searches:
+
 ```
   const [searchDate, setSearchDate] = useState('');
 
@@ -47,13 +49,16 @@ This is the snippet of code used for filtering searches:
 # userRole
 The contents on history page changes based on if the user is looking at it as a driver or a passenger.
 When in driver's mode they can view it as:
+
 ![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/5bab9a09-17ef-414f-b089-5183c99e905f)
 
 and when in passenger's mode, they can view it as:
+
 ![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/c5533aa3-1e57-4fa1-9f9a-25f324717e56)
 
 # Ride data
 Since we do not have backend for it and cannot access rides, we've used a sample data 'historyEntries'.
+
 ```
 const historyEntries = [
     // Sample data, replace with actual data fetching logic
