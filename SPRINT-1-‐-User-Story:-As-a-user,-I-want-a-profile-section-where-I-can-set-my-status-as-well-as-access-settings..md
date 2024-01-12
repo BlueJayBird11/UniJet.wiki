@@ -36,6 +36,12 @@ If you wish to use a button, then you can simply have it as an inner element
 ```
 
 # About Profile Page
+The profile's front end is composed of a greeting for the user along with their respective rating.
+
+![image](https://github.com/BlueJayBird11/UniJet/assets/80532206/24d34b8f-ee2d-4f7b-80c8-7fc2b3bdad02)
+
+This page also includes a simple settings page and a toggle button for offline and online
+
 
 ## Settings Icon
 
