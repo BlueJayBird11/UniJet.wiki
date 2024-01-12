@@ -79,7 +79,7 @@ In the future, the optimize button will try to find passengers with similar sche
 ### Optimize Functionality
 Currently, all the button does is shuffle the people's order.
 
-Shuffle function called with the button click:
+Shuffle function called with the button click, ChatGPT was used for this:
 
 ```
 const shuffleDrivers = () => {
