@@ -22,6 +22,10 @@ Users can filter the history entries by selecting a date from the date input fie
 
 ![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/4bfb7f8d-0d8c-4830-a6f1-b20911b0ef35)
 
+User's can also filter the ride by clicking the calendar button on the right side and it prompts up a calendar from where you can choose a date from.
+![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/67e4b965-b625-422e-8b60-1607cbfda870)
+
+
 This is the snippet of code used for filtering searches:
 ```
   const [searchDate, setSearchDate] = useState('');
