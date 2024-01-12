@@ -40,7 +40,7 @@ After clicking the "Edit Name" or "Edit Email" buttons, you will be taken to a p
 
 ![Screenshot (652)](https://github.com/BlueJayBird11/UniJet/assets/125402981/1586e375-f673-4adb-8022-345028bd01a8)
 
-To achieve this, NUM steps must be taken.
+To achieve this, four steps must be taken.
 
 1. State the hook to manage the 'name' input value: `const [name, setName] = useState("");`
 2. Create the event handler for the input change: 
