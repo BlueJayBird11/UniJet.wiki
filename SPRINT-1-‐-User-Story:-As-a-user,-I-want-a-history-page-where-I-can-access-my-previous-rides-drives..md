@@ -5,7 +5,6 @@ The history page can be accessed by clicking the clock button on the navigation 
 
 # Features
 User Role Based Display: Dynamically displays history entries based on the user's role (driver or passenger). For now, you can do it by changing this userRole in App.tsx
-![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/3bc1d5c7-2e0b-4e33-a606-6877b4ed00e3)
 
 Date Filtering: Allows users to filter the historical data based on a specific date. You can filter the dates by typing in the required date or selecting it. We used React's built in calendar feature for it.
 
@@ -13,6 +12,8 @@ Date Filtering: Allows users to filter the historical data based on a specific d
 
 # Usage
 The 'History' component is used to display a list of ride history entries. It requires 'userRole' to determine the perspective of the history for (Driver or passenger)
+![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/3bc1d5c7-2e0b-4e33-a606-6877b4ed00e3)
+
 
 <History userRole="driver" />
 
