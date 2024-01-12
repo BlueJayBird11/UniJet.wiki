@@ -8,6 +8,17 @@ User Role Based Display: Dynamically displays history entries based on the user'
 ![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/3bc1d5c7-2e0b-4e33-a606-6877b4ed00e3)
 
 Date Filtering: Allows users to filter the historical data based on a specific date. You can filter the dates by typing in the required date or selecting it. We used React's built in calendar feature for it.
+
+```
+
+# Usage
+The 'History' component is used to display a list of ride history entries. It requires 'userRole' to determine the perspective of the history for (Driver or passenger)
+
+<History userRole="driver" />
+
+# Filtering by Date
+Users can filter the history entries by selecting a date from the date input field.
+
 ![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/4bfb7f8d-0d8c-4830-a6f1-b20911b0ef35)
 This is the snippet of code used for filtering searches:
 ```
@@ -25,12 +36,3 @@ This is the snippet of code used for filtering searches:
     const convertedSearchDate = convertDateFormat(searchDate);
     return entry.date.includes(convertedSearchDate);
   });
-```
-
-# Usage
-The 'History' component is used to display a list of ride history entries. It requires 'userRole' to determine the perspective of the history for (Driver or passenger)
-
-<History userRole="driver" />
-
-# Filtering by Date
-Users can filter the history entries by selecting a date from the date input field.
