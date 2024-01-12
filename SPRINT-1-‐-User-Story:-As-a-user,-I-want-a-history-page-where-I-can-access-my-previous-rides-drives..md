@@ -1,5 +1,6 @@
 # About History Page
 The history page can be accessed by clicking the clock button on the navigation bar.
+
 ![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/19f67be8-fd15-4b6f-b410-273dd987d25b)
 
 # Features
