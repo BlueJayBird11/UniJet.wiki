@@ -35,7 +35,9 @@ If you wish to use a button, then you can simply have it as an inner element
 </Link>
 ```
 
-# About Settings Icon
+# About Profile Page
 
-# About Online/Offline Button
+## Settings Icon
+
+## Online/Offline Button
 
