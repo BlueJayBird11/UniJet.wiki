@@ -1,3 +1,5 @@
+# User Story: As a user, I want a history page where I can access my previous rides drives.
+
 # About History Page
 The history page can be accessed by clicking the clock button on the navigation bar.
 
