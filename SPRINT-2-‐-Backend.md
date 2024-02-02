@@ -54,3 +54,18 @@ In the backend folder, there is a files named `.env`
 This contains the variables used run the server and access the database, so if the password doesn't match, then it must be updated.
 
 _Todo: Making a database user strictly for UniJet is possibly a better option than using the default account_
+
+## Adding rows to tables
+
+To insert rows into a table (non-relational), follow this format:
+
+```
+INSERT INTO <tableName> (<var1>, <var2>, <var3>, <var4>) VALUES
+('ABC123', 'LA', NULL, 4.8),
+('XYZ789', 'CA', 3, 4.6);
+```
+
+For relational tables:
+```
+INSERT INTO registeredAs (passengerID, driverID) VALUES (1, 1);
+```
