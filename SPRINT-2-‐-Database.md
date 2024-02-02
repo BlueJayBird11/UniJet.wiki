@@ -14,14 +14,10 @@ In UniJet all users are automatically registered as passengers while it is left 
 ![image](https://github.com/BlueJayBird11/UniJet/assets/80532206/41e9b68b-ad10-42c1-854f-1b5425695f9d)
 ![image](https://github.com/BlueJayBird11/UniJet/assets/80532206/af529d26-ac97-45b0-909c-e753760bee84)
 
+# University and Classes
+![image](https://github.com/BlueJayBird11/UniJet/assets/80532206/6e786fc5-18d6-4aa6-82d3-54fe4fd109a0)
+![image](https://github.com/BlueJayBird11/UniJet/assets/80532206/0d9bc302-01dc-4fc9-8b71-60b2219ad684)
 
-Date Filtering: Allows users to filter the historical data based on a specific date. You can filter the dates by typing in the required date or selecting it. We used React's built in calendar feature for it.
-
-
-
-# Usage
-The 'History' component is used to display a list of ride history entries. It requires 'userRole' to determine the perspective of the history for (Driver or passenger)
-![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/3bc1d5c7-2e0b-4e33-a606-6877b4ed00e3)
 
 
 <History userRole="driver" />
