@@ -1,9 +1,9 @@
-# User Story: As a user, I want a history page where I can access my previous rides drives.
+# User Story: As a developer, I have a database to hold relevant information.
 
-# About History Page
-The history page can be accessed by clicking the clock button on the navigation bar.
+# Database Design
+First draft of the database
 
-![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/8274e9c9-744b-499f-8cd6-ed6afaa270bf)
+![image](https://github.com/BlueJayBird11/UniJet/assets/80532206/4f75de66-2ace-4c49-94c2-3f7966b7b9ad)
 
 # Features
 User Role Based Display: Dynamically displays history entries based on the user's role (driver or passenger). For now, you can do it by changing this userRole in App.tsx
