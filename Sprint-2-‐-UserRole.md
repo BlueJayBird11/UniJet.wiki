@@ -5,7 +5,7 @@ There are two roles users can take right now:
 - Driver: Driver lets you act as a driver and take passengers with you.
 - Passenger: Passenger lets you act as a passengers and go on a ride with the driver.
 
-# Usuage
+# Usage
 The option to select between ```Driver``` and a ```Passenger``` is first prompted when you sign up with the website.
 
 ![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/42ce713c-00f2-4f2d-8437-d066aa36c4b0)
