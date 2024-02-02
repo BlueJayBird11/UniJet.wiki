@@ -33,7 +33,7 @@ And, when you are in Passenger role, you can look at certain details about the d
 ![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/2dc7fd33-5972-4f02-ba64-6aca86094cff)
 
 
-The user role is defined by UserRoleCOntext.tsx.
+The user role is defined by UserRoleContext.tsx.
 ```
 type UserRoleContextType = {
   userRole: 'driver' | 'passenger';
