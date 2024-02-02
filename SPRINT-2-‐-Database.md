@@ -6,6 +6,7 @@ First draft of the database which should model all associated information.
 ![image](https://github.com/BlueJayBird11/UniJet/assets/80532206/4f75de66-2ace-4c49-94c2-3f7966b7b9ad)
 
 # Passengers and Drivers
+In UniJet all users are automatically registered as passengers while it is left as an option to register as a driver.
 ![image](https://github.com/BlueJayBird11/UniJet/assets/80532206/41e9b68b-ad10-42c1-854f-1b5425695f9d)
 ![image](https://github.com/BlueJayBird11/UniJet/assets/80532206/af529d26-ac97-45b0-909c-e753760bee84)
 
