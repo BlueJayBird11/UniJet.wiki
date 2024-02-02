@@ -13,7 +13,7 @@ The signup page can be accessed from the link in the login page that says ```Sig
 If you want to go back to login page, you can by pressing the link that says ```Login```
 
 # Features 
-## Login Page
+###  Login Page
 To login, you just put your email and password and you can login into the website. (Note: As of now, we don't have a backend fully implemented yet, so you can login with any credentials ending with @latech.edu)
 We made it such that you can only login using your college credentials. If any other emails except the ones ending with ```@latech.edu``` are used, it will not grant you access. 
 
