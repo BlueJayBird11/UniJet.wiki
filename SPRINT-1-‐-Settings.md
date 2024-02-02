@@ -1,3 +1,5 @@
+# SPRINT 1 ‐ User Story: As a user, I want a settings page.
+
 # About Settings Page
 The settings page is accessed by clicking the gear icon in the upper right of the profile page. 
 
