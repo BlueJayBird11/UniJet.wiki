@@ -1,3 +1,5 @@
+# User Story: As a user, I want a profile section where I can set my status as well as access settings.
+
 # About Navigation Bar
 One of the first things that was necessary when creating the web application was the navigation bar:
 
