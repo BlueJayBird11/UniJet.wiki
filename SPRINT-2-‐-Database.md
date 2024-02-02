@@ -1,12 +1,14 @@
 # User Story: As a developer, I have a database to hold relevant information.
 
 # Database Design
-First draft of the database
+First draft of the database which should model all associated information.
 
 ![image](https://github.com/BlueJayBird11/UniJet/assets/80532206/4f75de66-2ace-4c49-94c2-3f7966b7b9ad)
 
-# Features
-User Role Based Display: Dynamically displays history entries based on the user's role (driver or passenger). For now, you can do it by changing this userRole in App.tsx
+# Passengers and Drivers
+![image](https://github.com/BlueJayBird11/UniJet/assets/80532206/41e9b68b-ad10-42c1-854f-1b5425695f9d)
+![image](https://github.com/BlueJayBird11/UniJet/assets/80532206/af529d26-ac97-45b0-909c-e753760bee84)
+
 
 Date Filtering: Allows users to filter the historical data based on a specific date. You can filter the dates by typing in the required date or selecting it. We used React's built in calendar feature for it.
 
