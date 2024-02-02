@@ -12,7 +12,7 @@ schedule refers to the school schedule of the rider and driver.
 available seats refers to the total amount of passengers a driver is willing to take at a time.
 In UniJet all users are automatically registered as passengers while it is left as an option to register as a driver.
 ![image](https://github.com/BlueJayBird11/UniJet/assets/80532206/41e9b68b-ad10-42c1-854f-1b5425695f9d)
-![image](https://github.com/BlueJayBird11/UniJet/assets/80532206/af529d26-ac97-45b0-909c-e753760bee84)
+![image](https://github.com/BlueJayBird11/UniJet/assets/80532206/ac24392e-6858-4383-815c-4a376b2ae351)
 
 # University and Classes
 This will contain information regarding which courses are offered by a specific university. It will also contain information such as the primary and secondary colors which will be leveraged in dynamically creating the look of the frontend  
