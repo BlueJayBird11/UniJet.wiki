@@ -15,8 +15,8 @@ In UniJet all users are automatically registered as passengers while it is left 
 ![image](https://github.com/BlueJayBird11/UniJet/assets/80532206/af529d26-ac97-45b0-909c-e753760bee84)
 
 # University and Classes
-![image](https://github.com/BlueJayBird11/UniJet/assets/80532206/0d9bc302-01dc-4fc9-8b71-60b2219ad684)
-![image](https://github.com/BlueJayBird11/UniJet/assets/80532206/6e786fc5-18d6-4aa6-82d3-54fe4fd109a0)
+![image](https://github.com/BlueJayBird11/UniJet/assets/80532206/0d9bc302-01dc-4fc9-8b71-60b2219ad684 | height=200)
+![image](https://github.com/BlueJayBird11/UniJet/assets/80532206/6e786fc5-18d6-4aa6-82d3-54fe4fd109a0 | height=100)
 
 
 
