@@ -15,7 +15,7 @@ This allows you to send any issues you encounter with the website directly to th
 
 
 # Current status
-The report system is handled by handleReportSubmit function on settings/index.tsx. Currently, we do not have the API integrated so that we can actually send emails/ reports, due to technical issues with the API. But, should be accessible by next sprint.
+The report system is handled by ```handleReportSubmit``` function on settings/index.tsx. Currently, we do not have the API integrated so that we can actually send emails/ reports, due to technical issues with the API. But, should be accessible by next sprint.
 
 ![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/f369991d-2fd7-4922-a0b8-02c1a4a17329)
 
