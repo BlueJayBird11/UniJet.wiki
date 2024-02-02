@@ -7,6 +7,7 @@ First draft of the database which should model all associated information.
 
 # Passengers and Drivers
 ![image](https://github.com/BlueJayBird11/UniJet/assets/80532206/41e9b68b-ad10-42c1-854f-1b5425695f9d)
+![image](https://github.com/BlueJayBird11/UniJet/assets/80532206/f016241d-e8f5-47ba-8139-8979ed908fcb)
 ![image](https://github.com/BlueJayBird11/UniJet/assets/80532206/af529d26-ac97-45b0-909c-e753760bee84)
 
 
