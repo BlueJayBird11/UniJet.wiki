@@ -1,3 +1,5 @@
+# User Story: As a user, I want a ride drive page which lets me view other profiles that are active.
+
 # About Drivers
 The Find Driver's page shows a list of passenger's looking for drivers:
 
