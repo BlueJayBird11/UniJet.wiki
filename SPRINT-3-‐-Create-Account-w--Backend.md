@@ -63,3 +63,25 @@ const postPassenger = async(user: Passenger) => {
 ```
 
 # Backend
+The backend is only used for one request in the frontend, but it is divided into a couple of steps.
+
+## Email Duplicate Check
+First, the backend uses a query to grab all the passengers using that email, which returns an empty list is there are none. If there is one already, the server sends a response to the frontend saying that the email is already in use.
+
+```
+const result = await pool.query(
+  "SELECT * FROM passengers WHERE email = $1",
+  [req.body.email]
+);
+
+console.log(result.rows.length);
+if (result.rows.length === 1) {
+  res.status(409).json({
+    message: "Email already in use.",
+  });
+  throw new Error("Email in use");
+}
+```
+## Password Hash
+
+## Adding user to table
