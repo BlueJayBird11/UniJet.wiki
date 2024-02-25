@@ -20,7 +20,7 @@ After users submit the report, devs team get email about it like follows:
 We are using formspree.io, a third party software API to send and receive emails. Since users are not supposed to use any confidential information to use this feature, their data is secured. If any private and confidential discussions are to be held, devs team can directly email the recipient with the email address they provide while filling out the form. The following are the code snippets use to call `formspree` API, it is located in `index.tsx` of settings page. 
 
 ```
-        const response = await fetch('https://formspree.io/f/xdoqgnoq', {
+        const response = await fetch('https://formspree.io/f/xyzxyzxy', {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json',
@@ -30,4 +30,4 @@ We are using formspree.io, a third party software API to send and receive emails
         });
 ```
 
-`Formspree` provides the feature to hide the email address of devs team and encode them in 8 character long string, making it secure online.
+`Formspree` provides the feature to hide the email address of devs team and encode them in 8 character long string, here I represented it as `xyzxyzxy` so that it won't get leaked and we get spam emails. Even if the code is leaked, our gmail account stays hidden, making it secure online.
