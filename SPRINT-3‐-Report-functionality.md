@@ -4,7 +4,7 @@
 Report button from Sprint 2 was upgraded, now users can actively describe their issue and send emails to devs.
 
 
-# Usuage
+# Usage
 After pressing the report button on the settings page, the interface looks like this:
 
 ![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/60a8a62b-95c6-4099-a3de-d267ac2b78fd)
