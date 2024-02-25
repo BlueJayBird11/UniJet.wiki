@@ -32,6 +32,10 @@ Main file for `firebase` API are located in `Firebase_stuff` inside `loginAndSig
 
 ## Use in `Login Page`
 In login page, firebase is currently used to authenticate whether the said email is is authentic or not, it can detect if the email is in database, or if it is an invalid credentials, or if the user account associated with the email is suspended by devs team. 
+
+![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/0a101d64-21de-44f4-851a-beafccf4fe65)
+
+
 The following is the snippet of code that handles firebase in login page:
 
 ```
@@ -96,3 +100,8 @@ The following is snippet of code that handles firebase in SignUp page:
     }
   }
 ```
+
+# Firebase dashboard
+Firebase provides devs team a dashboard from where they can control the user accounts without risking their confidential information such as their password. Devs team can manually `send reset password link` to the users, `disable their accounts`, or `delete their account`, but they are not able to view passwords and other sensitive details abouts the users. These account details are hashed by firebase's software and are stored securely. 
+
+![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/9a324399-ea17-4eed-8105-8d3e24f1e699)
