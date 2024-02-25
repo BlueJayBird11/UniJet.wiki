@@ -65,3 +65,42 @@ else {
 2. Someone needs to add to the frontend an "incorrect password or email" to let the user know.
 
 # Backend
+The route used for this is "apt/v1/login", and it takes a JSON body of 2 things, the email and a password.
+
+First, the server makes a get request using that email, and compares the stored password to the given password with the bcrypt library,
+
+```
+const result = await pool.query(
+  "SELECT * FROM passengers WHERE email = $1",
+  [req.body.email]
+);
+const isValid = await verifyPassword(
+  req.body.passwordHash,
+  result.rows[0].passwordhash
+);
+```
+
+Then, if the password is invalid, it sends a response to the client with a status of 401:
+
+```
+if (!isValid) {
+  res.status(401).json({ message: "Authentication failed", token: -1 });
+}
+```
+
+If the password is valid, the server makes another get request to grab only the necessary information (we don't want to send the hash to the frontend) and sends it back with a response with a status of 200.
+
+```
+const token1 = "200";
+
+const newResults = await pool.query(
+  "SELECT birthDate, email, phoneNumber, firstName, lastName, userStatus, carPool FROM passengers WHERE email = $1",
+  [req.body.email]
+);
+res.status(200).json({
+  token: token1,
+  passenger: newResults.rows[0],
+  message: "Success",
+});
+console.log("LOGIN: SUCCESS");
+```
