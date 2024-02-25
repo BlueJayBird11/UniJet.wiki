@@ -71,3 +71,28 @@ export default new DriverRoutes().router;
 ```
 
 BaseRoutes is used for making the routes themselves, and the pool allows the server to connect directly to the Postgres database to run queries.
+
+## example
+Here is an example of how both of these are used to get one passenger by their ID:
+
+```
+this.router.get("/:id", async (req, res) => {
+  try {
+    // console.log(req.params.id);
+    const results = await pool.query(
+      "SELECT * FROM passengers WHERE id = $1",
+      [req.params.id]
+    );
+    res.status(200).json({
+      status: "success",
+      data: {
+        passenger: results.rows[0],
+      },
+    });
+  } catch (err) {
+    console.log(err);
+  }
+});
+```
+
+**Note that research should be done to send back responses with the correct status to the frontend.**
