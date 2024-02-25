@@ -83,5 +83,33 @@ if (result.rows.length === 1) {
 }
 ```
 ## Password Hash
+The backend then uses the bcrypt library to hash the password with a salt of 10. This can be made more secure in the future.
+```
+const hash = await bcrypt.hash(req.body.passwordHash, 10);
+```
 
 ## Adding user to table
+Then, the server sends a request to the database to add a new row to the passengers table with the new hash and the other given information.
+
+```
+const results = await pool.query(
+  "INSERT INTO passengers (birthDate, email, passwordHash, phoneNumber, firstName, lastName, userStatus, carPool, rating, schedule) \
+    VALUES ($1, $2, $3, $4, $5, $6, 0, $7, NULL, NULL) returning *",
+  [
+    req.body.birthDate,
+    req.body.email,
+    hash,
+    req.body.phoneNumber,
+    req.body.firstName,
+    req.body.lastName,
+    req.body.carPool,
+  ]
+);
+
+res.status(201).json({
+  status: "success",
+  data: {
+    passengers: results.rows[0],
+  },
+});
+```
