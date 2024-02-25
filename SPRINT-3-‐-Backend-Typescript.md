@@ -23,4 +23,27 @@ constructor() {
 }
 ```
 
+If a developer need to add a plugin, then it can done in the plugins function.
+
+```
+protected plugins(): void {
+  this.app.use(express.json());
+  this.app.use(express.urlencoded({ extended: true }));
+}
+```
+
+Finally, if a developer needs to add a route to the server, then it should be done in a file and added to the routes function in the app:
+
+```
+protected routes(): void {
+  this.app.route("/").get((req: Request, res: Response) => {
+    res.send("welcome home");
+  });
+  this.app.use("/api/v1/passengers", PassengerRouter);
+  this.app.use("/api/v1/classInfo", ClassInfoRouter);
+  this.app.use("/api/v1/login", LoginRouter);
+  this.app.use("/api/v1/forgotpassword", ForgotPassword);
+}
+```
+
 # Routes
