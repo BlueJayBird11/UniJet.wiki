@@ -1,10 +1,10 @@
 # User Story: As a user, I have an option to reset my password incase I forget it.
 
 # About
-While resetting your password, you are sent a One Time Password (OTP) to your email, to verify your email authenticity.  
+While resetting your password, you are sent a One-Time-Password (OTP) to your email, to verify your email authenticity.  
 
 # Usage
-To reset your password, you press the Reset it link on the login page:
+To reset your password, you press the `Reset it` link on the login page:
 
 ![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/d1601903-c3ee-4036-a989-713de5c87c43)
 
@@ -12,15 +12,15 @@ After that, you will be prompted to page that asks for email associated with the
 
 ![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/604d4ee4-9ce1-4dab-85ff-0e1217f4b0ee)
 
-After that you get your OTP in your email:
+After that, you get your OTP in your email:
 
 ![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/26d472de-51ed-4b8f-9fdc-078ff99d01e2)
 
-User are then to provided the associated email address and the OTP and verify their account.
+Users are then asked to provide the associated email address and the OTP to verify their account.
 
 ![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/af966924-7b83-456b-bb10-f9cd5d1d5c6a)
 
-If verified successfully, you will then receive an alert saying verified successfully and are then prompted to page where you can change your password.
+If verified successfully, users will then receive an alert saying verified successfully and are then prompted to a page where they can change their password.
 
 ![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/1e67f378-7deb-454e-bfe3-0deaa2c28b58)
 
