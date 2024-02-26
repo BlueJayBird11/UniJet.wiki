@@ -31,3 +31,90 @@ If the verification fails due to wrong credentials used while verifying, it will
 
 ![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/45027cb8-fc96-44dd-bd6f-611513fb42da)
 
+
+# Workings
+
+## backend
+The backend working for generating and sending OTP are located in `ForgotPassword.ts` inside backend_ts. We are using `nodemailer` & `dotenv` to send emails. The `.env` file is not to be pushed in github repo for public use. 
+This is the snippet of code tasked with generating OTP and sending the email:
+
+```
+    this.router.post('/send-otp', async (req, res) => {
+        // req: { body: { email: any; }; }, res: { json: (arg0: { message: string; }) => void; status: (arg0: number) => { (): any; new(): any; json: { (arg0: { error: string; }): void; new(): any; }; }; }
+        const email = req.body.email;
+        const otp = Math.floor(100000 + Math.random() * 900000).toString(); // 6 digit OTP
+        otpDatabase[email] = otp; // Store OTP
+    
+        try {
+            console.log(email)
+            await transporter.sendMail({
+                from: process.env.EMAIL_USER,
+                to: email,
+                subject: 'Your OTP',
+                text: `Your OTP is: ${otp}`,
+            });
+            res.json({ message: 'OTP sent successfully.' });
+        } catch (error) {
+            console.error('Error sending email:', error);
+            res.status(500).json({ error: 'Failed to send OTP.' });
+        }
+    });
+```
+
+And this is the snippet of code tasked with verifying the OTP and the email address:
+
+```
+    this.router.post('/verify-otp', (req, res) => {
+        // req: { body: { email: any; otp: any; }; }, res: { json: (arg0: { message: string; }) => void; status: (arg0: number) => { (): any; new(): any; json: { (arg0: { error: string; }): void; new(): any; }; }; }
+        // const { email, otp } = req.body;
+        const email = req.body.email;
+        const otp = req.body.otp
+        if (otpDatabase[email] && otpDatabase[email] === otp) {
+            // OTP matches
+            delete otpDatabase[email]; // Consider deleting the OTP after successful verification
+            res.json({ message: 'OTP verified successfully.' });
+        } else {
+            // OTP does not match
+            res.status(400).json({ error: 'OTP verification failed.' });
+        }
+    });
+```
+
+
+## frontend
+There are three files associated with resetting password, all three files are located in `Unijet/frontend/src/scenes/loginAndSignup/` 
+The `ForgotPasswordPage.tsx` takes the email provided by the user and calls the backend to send the email.
+
+```
+      // Call backend API to send OTP
+      axios.post('http://localhost:8000/api/send-otp', { email })
+          .then((response) => {
+              // Assuming the backend sends a success message
+              console.log(response.data.message);
+              alert("If the email is registered with us, you will receive an OTP.");
+              // Navigate to OTP verification page
+              navigate('/otpverificationpage');
+          })
+          .catch((error) => {
+              console.error("Error sending OTP:", error);
+              alert("Failed to send OTP. Please try again.");
+          });
+```
+The `OTPVerificationPage.tsx` asks user for their email address and their OTP to verify the authenticity, it calls backend to verify OTP.
+
+```
+    const verifyOtp = async () => {
+        axios.post('http://localhost:8000/api/verify-otp', { email, otp })
+            .then((response) => {
+                // Handle successful OTP verification
+                alert("OTP verified successfully.");
+                navigate('/change-password'); // Adjust this as necessary
+            })
+            .catch((error) => {
+                // Handle error in OTP verification
+                console.error("Error verifying OTP:", error);
+                alert("Failed to verify OTP. Please try again.");
+            });
+    };
+```
+Finally, after being successfully verified, users are then prompted to `ChangePasswordPage.tsx` from where they can change their password.
