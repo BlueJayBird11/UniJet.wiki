@@ -33,6 +33,7 @@ If the verification fails due to wrong credentials used while verifying, it will
 
 
 # Workings
+The inner working of these features are divided into two parts, backend and frontend. 
 
 ## backend
 The backend working for generating and sending OTP are located in `ForgotPassword.ts` inside backend_ts. We are using `nodemailer` & `dotenv` to send emails. The `.env` file is not to be pushed in github repo for public use. 
