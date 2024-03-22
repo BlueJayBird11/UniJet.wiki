@@ -1,6 +1,6 @@
 # As a user, I have routes that are displayed connecting my current location to my destination(s).
 
-The goal for this user story is to create routes that highlight the path the driver should take in order to pick the rider up and deliver them to their destination. To do this, several steps must be taken.
+The goal for this user story is to create routes that highlight the path the driver should take in order to pick the rider up and the path to deliver them to their destination. To do this, several steps must be taken.
 
 First, you must create an account at mapbox.com and obtain an access token. Once completed, you must also install the Mapbox SDK using `npm install @mapbox/mapbox-sdk` and use necessary imports.
 
@@ -36,10 +36,56 @@ const fetchRoute = async (startLat: number, startLng: number, endLat: number, en
 };
 ```
 
-Now, we will further add to the `useEffect` hook. 
+Now, we will add to the `useEffect` hook that we touched on briefly earlier. `navigator.geolocation.watchPosition` is used to continuously monitor the user's position. When a new position is obtained, the `position` state is updated, and the `fetchRoute` function fetches routes to the destinations. A cleanup function is then returned to clear the geolocation watch when the component unomounts.
 
+```
+useEffect(() => {
+  // Watch user's geolocation
+  const watchId = navigator.geolocation.watchPosition(
+    (position) => {
+      const { latitude, longitude } = position.coords;
+      setPosition([latitude, longitude]);
+      // Fetch route to destination
+      fetchRoute(latitude, longitude, placeholderLocation[0], placeholderLocation[1], setRouteToDestination);
+      // Fetch reverse route (from driver's location to user's location)
+      fetchRoute(driverLocation[0], driverLocation[1], latitude, longitude, setRouteToUser);
+    },
+    (error) => console.error('Error watching position:', error),
+    { enableHighAccuracy: true, maximumAge: 0 }
+  );
 
+  return () => navigator.geolocation.clearWatch(watchId);
+}, []);
+```
 
+Finally, we must display the lines of the defined routes. `routeToDestination` and `routeToUser` states are checked to make sure they are not null, then the corresponding polylines are rendered.
 
+```
+return (
+  <div className="h-screen">
+    <MapContainer style={{ width: '100%', height: '90.5%' }} center={position} zoom={13} scrollWheelZoom={true}>
+      {/* OpenStreetMap Tile Layer */}
+      <TileLayer
+        attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+        url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
+      />
+      {/* Marker for user's current location */}
+      <Marker position={position}>
+        <Popup>You are here</Popup>
+      </Marker>
+      {/* Polyline for route to destination */}
+      {routeToDestination && <Polyline positions={routeToDestination} color="blue" />}
+      {/* Polyline for route from driver's location to user's location */}
+      {routeToUser && <Polyline positions={routeToUser} color="red" />}
+    </MapContainer>
+  </div>
+);
+```
+
+After all these steps have been taken, your map should look something like this:
+
+![image](https://github.com/BlueJayBird11/UniJet/assets/125402981/0920252b-0dff-424c-b131-54fcad488a12)
+
+The red route goes from the a placeholder driver location to the rider's location, and the blue route goes from the rider's location to the rider's placeholder destination.
 
 
