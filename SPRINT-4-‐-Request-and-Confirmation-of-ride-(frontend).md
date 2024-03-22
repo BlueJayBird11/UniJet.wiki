@@ -26,5 +26,9 @@ After driver reaches the pickup location, it will send confirmation saying your 
 
 ![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/ef4733e9-7155-4275-afc3-74c1b23be14d)
 
+After the ride is completed, it will then show confirmation saying the ride is completed and provides user an option to rate their driver.
 
+![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/45c0ac8b-1c0f-47de-8eef-df022feccaab)
 
+# Workings
+The files associated with these implementations are located in `frontend/src/scenes/map`
