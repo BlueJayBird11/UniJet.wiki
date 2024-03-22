@@ -73,7 +73,7 @@ This is the snippet of code that handles sending the OTP by calling the backend:
             }
         } catch (error: any) {
             console.error('Error sending OTP:', error);
-            alert((error.response?.data?.error || 'Failed to send OTP') as string); // Cast to string if needed
+            alert((error.response?.data?.error || 'Failed to send OTP') as string);
             setOtpSent(false); // Failed to send OTP
         }
     };
@@ -98,7 +98,7 @@ And this is the snippet of code that handles verifying OTP by calling the backen
             }
         } catch (error: any) {
             console.error('Error verifying OTP:', error);
-            setOtpError((error.response?.data?.error || 'Failed to verify OTP') as string); // Cast to string if needed
+            setOtpError((error.response?.data?.error || 'Failed to verify OTP') as string);
         }
     };
 ```
