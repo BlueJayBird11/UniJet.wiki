@@ -11,3 +11,7 @@ pandas: https://pypi.org/project/pandas/
 
 # Location
 all scripts are located in the in the db\UniJetScript\ folder. these scripts are in working condition, in order to run them the only changes that must be made is the addition of a hostname and password to connect to the database
+
+# Example
+all scripts are similar in nature to the following one: 
+![image](https://github.com/BlueJayBird11/UniJet/assets/80532206/93b82d91-86ad-4ba6-89ed-cf0a1299710c)
