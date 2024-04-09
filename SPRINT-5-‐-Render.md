@@ -5,6 +5,11 @@ For the sake of security, I will not be showing anything specific that may put t
 On render, there are 3 things hosted, the frontend as a static site, the backend as a web service, and the Postgres database as a database server.
 
 # Frontend
+Build command:
+
+```
+npm install; npm run build
+```
 
 # Backend
 Build command:
