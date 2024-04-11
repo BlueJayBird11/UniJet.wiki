@@ -50,4 +50,34 @@ To create a button that resets the view that the user has of the map, the React 
 ```
 
 ### Driver and Destination Icons
-To implement icons that appear on the Driver and Destination locations, 
+To implement icons that appear on the Driver and Destination locations, you will need to first place the images you want to use in the assets folder. Next, define the icons using Leaflet's `L.icon` method.
+
+```
+const carIcon = L.icon({
+  iconUrl: '@/assets/car.png', 
+  iconSize: [32, 32], 
+});
+
+const destinationIcon = L.icon({
+  iconUrl: '@/assets/destination.png', 
+  iconSize: [32, 32], 
+});
+```
+
+To make these icons actually appear on the map, I attempted to use `Marker` components. This did not work as intended, and the only way I have been able to get it to work is if you replace the image path with a link to the image online. It does not work with every image hosting site however.
+
+```
+        {/* Placeholder location marker with destination icon */}
+        <Marker position={placeholderLocation} icon={destinationIcon}>
+          <Popup>Destination Location</Popup>
+        </Marker>
+
+        {/* Driver location marker with car icon */}
+        <Marker position={driverLocation} icon={carIcon}>
+          <Popup>Driver Location</Popup>
+        </Marker>
+```
+
+
+
+
