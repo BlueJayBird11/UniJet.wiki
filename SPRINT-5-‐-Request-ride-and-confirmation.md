@@ -8,13 +8,11 @@ To experience the walk-through, go to maps and then click on this button that sa
 
 ![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/e742eb0b-79be-4c85-aee4-d0c82eaf469b)
 
-After you have selected the location you want to go to (supposedly), it will ask for confirmation if you want to request ride for that location.
-
-![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/d85a86a9-5bba-4a2e-a949-b71b9ddb40e5)
-
-Then it will start looking for drivers nearby. If a driver accepts the request, it will then show the rider driver details and asks the user if they want to continue with the driver.
+This button is a place holder for the destination, after pressing the button, it will then ask the user is they want to request ride for that location.
 
 ![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/3ad7536b-7596-4a60-a345-6e94110cf473)
+
+Then it will start looking for drivers nearby.
 
 ![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/17dc0048-af07-4597-bd39-77ba149b6fa5)
 
@@ -46,3 +44,17 @@ After you rate the driver, it will show in console how much you rated the driver
 
 # Workings
 The files associated with these implementations are located in `frontend/src/scenes/map`
+
+# GIFs used
+The gifs used for this features are:
+
+![car](https://github.com/BlueJayBird11/UniJet/assets/113374621/90c29b35-191b-474d-8ecf-9314a66265bd)
+
+Source: 
+
+![search](https://github.com/BlueJayBird11/UniJet/assets/113374621/7a30989f-9133-40d0-8833-d58c848d1bda)
+
+Source: https://giphy.com/stickers/eyes-look-see-FkdU6Or6txxpPdOsL8 
+
+
+
