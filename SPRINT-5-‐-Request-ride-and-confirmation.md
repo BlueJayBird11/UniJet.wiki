@@ -8,7 +8,7 @@ To experience the walk-through, go to maps and then click on this button that sa
 
 ![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/e742eb0b-79be-4c85-aee4-d0c82eaf469b)
 
-This button is a place holder for the destination, after pressing the button, it will then ask the user is they want to request ride for that location.
+This button is a place holder for the destination, after pressing the button, it will then ask the user if they want to request ride for that location.
 
 ![image](https://github.com/BlueJayBird11/UniJet/assets/113374621/3ad7536b-7596-4a60-a345-6e94110cf473)
 
