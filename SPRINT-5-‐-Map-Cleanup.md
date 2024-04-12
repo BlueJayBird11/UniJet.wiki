@@ -22,6 +22,8 @@ To update the route design on the map, there are not a lot of customizable optio
 ```
 
 ### User Location Icon
+![image](https://github.com/BlueJayBird11/UniJet/assets/125402981/fa329db9-7efa-4e45-abdc-b7618e785cbc)
+
 In order to update the user location icon, `CircleMaker` components were utilized to create a blue circle with a thin white outline. 
 
 ```
@@ -35,6 +37,8 @@ In order to update the user location icon, `CircleMaker` components were utilize
 ```
 
 ### Reset View Button
+![unijet_map_reset_view-ezgif com-crop](https://github.com/BlueJayBird11/UniJet/assets/125402981/b48c90de-13c8-4803-8cb5-12f914f87407)
+
 To create a button that resets the view that the user has of the map, the React Leaflet `useMap` hook was used. When the button is clicked, the `resetView` function is called which "flies" the map over to the user's current position. The `zIndex` is set to `9999` so that the button does not get hidden under the map. The second parameter in `map.flyTo` defines the amount of zooming in that will be done. In this case, `16` was plenty.
 
 ```
@@ -50,6 +54,8 @@ To create a button that resets the view that the user has of the map, the React 
 ```
 
 ### Driver and Destination Icons
+![image](https://github.com/BlueJayBird11/UniJet/assets/125402981/9fc4479a-f3a6-46b9-a1b5-3e9b104e25c3)
+
 To implement icons that appear on the Driver and Destination locations, you will need to first place the images you want to use in the assets folder. Next, define the icons using Leaflet's `L.icon` method.
 
 ```
