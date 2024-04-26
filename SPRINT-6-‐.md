@@ -1,0 +1,3 @@
+### As a user, I have a refactored user interface that is visually appealing.
+
+The focus of this story is to make our UI look less default and have a more visually pleasing color palette. This story was pretty straight forward as all I had to do was create/edit color variables and edit Tailwind and HTML. The main thing to note is that new color variables were added to tailwind.config.cjs. These will hopefully be updated to be more organized in the future.
